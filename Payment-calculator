@@ -1,0 +1,29 @@
+#include<iostream>
+using namespace std;
+int main(){
+
+    int days,f;
+
+    cout<<"Enter Leaving Days:";
+    cin>>days;
+
+    if( days<=5){
+        cout<<"For 1-5 Days: $"<<days*1;
+    }
+
+    else if(days<=10){
+        f=((days-5)*2) +5;
+        cout<<"For 6-10 Days: $"<<f;
+    }
+
+    else if(days>10&&days<=30){
+        f=((days-10)*5)+(5*2)+5;
+        cout<<"For 10-30 Days: $"<<f;
+    }
+
+    else if(days>30){
+        cout<<"Your Mmbeship is Suspended..";
+    }
+
+
+}
